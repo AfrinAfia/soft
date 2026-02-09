@@ -1,0 +1,6 @@
+ git config --global user.name "AfrinAfia"
+git config --global user.email "afiaa900@gmail.com"
+ git init
+
+
+ git remote add origin https://github.com/AfrinAfia/soft.git
